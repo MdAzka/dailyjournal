@@ -66,7 +66,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     <head>
         <meta charset="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <title>Login | My Daily Journal</title>
+        <title>Login | My Daily Journal By Azka</title>
         <link rel="icon" href="img/logo.png" />
         <link
             rel="stylesheet"
